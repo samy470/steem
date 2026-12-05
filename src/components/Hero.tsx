@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 import type { RootState } from '../redux/store';
 import { t } from './i18n';
-import { CoverBackground } from './coverbackground';
+import { CoverBackground } from './CoverBackground';
 
 const Hero = () => {
   const lang = useSelector((s: RootState) => s.language.lang);
